@@ -8,3 +8,7 @@
 - hope2_slow_money: "Inspiring Emotional" by Easy_Eva, https://pixabay.com/music/small-emotions-inspiring-emotional-605990/
 - hope3_building_year: "Cinematic Hope" by AtlasAudio, https://pixabay.com/music/orchestral-cinematic-hope-639607/
 - hope4_not_behind: "Inspiring Piano Cinematic Trailer" by Kulakovka, https://pixabay.com/music/epic-classical-inspiring-piano-cinematic-trailer-614895/
+- hope5_december_different: "Christmas Piano" by slowtel, https://pixabay.com/music/christmas-christmas-piano-644206/
+- hope6_money_tight: "Japanese Style Calm Piano" by pianocafe_kumi, https://pixabay.com/music/modern-classical-japanese-style-calm-piano%E5%AF%92%E6%9C%88-278981/
+- hope7_before_january: "Uplifting" by AtlasAudio, https://pixabay.com/music/modern-classical-uplifting-645067/
+- hope8_peace_new_rich: "The Comforts of Home" by matthew_c_wright, https://pixabay.com/music/solo-piano-relaxing-royalty-free-piano-quotthe-comforts-of-homequot-580843/

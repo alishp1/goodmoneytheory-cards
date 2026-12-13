@@ -12,3 +12,4 @@
 - hope6_money_tight: "Japanese Style Calm Piano" by pianocafe_kumi, https://pixabay.com/music/modern-classical-japanese-style-calm-piano%E5%AF%92%E6%9C%88-278981/
 - hope7_before_january: "Uplifting" by AtlasAudio, https://pixabay.com/music/modern-classical-uplifting-645067/
 - hope8_peace_new_rich: "The Comforts of Home" by matthew_c_wright, https://pixabay.com/music/solo-piano-relaxing-royalty-free-piano-quotthe-comforts-of-homequot-580843/
+- humor1_december_me: "Christmas Event Upbeat (Once Upon a Christmas)" by bombinsound, https://pixabay.com/music/christmas-christmas-event-upbeat-once-upon-a-christmas-638761/

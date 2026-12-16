@@ -1,0 +1,79 @@
+[
+ {
+  "id": "b01_gas",
+  "photo": "fuel-1596622",
+  "text": "[BREAKING:] Gas prices are up [22.2%] from a year ago, according to the latest government inflation report.",
+  "source": "BLS CPI, Nov 2026 (released Dec 10): gasoline +22.2% over 12 months",
+  "caption": "Every fill-up hurts a little more this winter.\n\nIf a family fills a 15-gallon tank once a week, a 22% jump adds up to hundreds of dollars a year. For the same drive to the same job.\n\nThat's before groceries, rent, heating, and everything else that went up too.\n\nAnd the paycheck? Average wages grew about 3% this year.\n\nThen people wonder why it feels like you're working harder and getting nowhere.\n\nI don't think people are bad with money. They're just paying more to keep living the same life.\n\nYou can't budget your way out of a price you can't avoid."
+ },
+ {
+  "id": "b02_airfare",
+  "photo": "airplane-3702676",
+  "text": "[BREAKING:] Airline fares are up [29.7%] from a year ago, right before holiday travel.",
+  "source": "BLS CPI, Nov 2026 (released Dec 10), Table 1: airline fares +29.7% over 12 months",
+  "caption": "Going home for Christmas just got a lot more expensive.\n\nA $400 ticket last year is about $520 now. For a family of four, that's nearly $500 extra just to sit at mom's table.\n\nThat's before bags, parking, and the rental car.\n\nSo a lot of families will make the call this year: stay home, video call grandma, try again next year.\n\nAnd then people wonder why holidays feel lonelier.\n\nI don't think people care less about family. They're just doing the math.\n\nBeing together shouldn't be a luxury."
+ },
+ {
+  "id": "b03_home_sales",
+  "photo": "home-2409009",
+  "text": "[BREAKING:] US home sales just fell to their lowest level since [2010.] The median home now costs $409,400.",
+  "source": "NAR Existing-Home Sales, Nov 2026 (released Dec 9): 3.49M annual rate, lowest since July 2010; median $409,400",
+  "caption": "Nobody is buying, and prices still aren't really coming down.\n\nAt $409,400 with 10% down and a 7%+ mortgage, the payment is close to $2,500 a month before taxes and insurance.\n\nThat's before repairs, HOA fees, and everything a home actually needs.\n\nAnd 30% of homes were bought with all cash. Cash.\n\nThen people wonder why young couples keep renting into their 40s.\n\nI don't think this generation doesn't want to own. They just keep getting outbid by people who don't need a loan.\n\nA house used to be the start of adult life. Now it's the finish line."
+ },
+ {
+  "id": "b04_mortgage",
+  "photo": "new-home-1703725",
+  "text": "The average 30-year mortgage rate is [7.21%.] One year ago, it was 6.19%.",
+  "source": "Freddie Mac PMMS, Dec 3 2026: 30-yr 7.21%, year-ago 6.19%",
+  "caption": "One percent doesn't sound like much. Until you do the math.\n\nOn a $350,000 loan, going from 6.19% to 7.21% adds about $235 a month. That's roughly $2,800 a year, for the exact same house.\n\nOver 30 years, that's more than $80,000 extra in interest.\n\nThat's before property taxes and insurance, which went up too.\n\nAnd then people wonder why nobody is moving.\n\nI don't think families are stuck because they want to be. They're stuck because their old rate is the only affordable thing they own.\n\nSometimes staying put is the smartest money move there is."
+ },
+ {
+  "id": "b05_jobs",
+  "photo": "chairs-2181916",
+  "text": "[BREAKING:] The US economy lost [6,000 jobs] in November. Economists expected a gain of 86,000.",
+  "source": "BLS Employment Situation, Nov 2026 (released Dec 4): -6K payrolls; Dow Jones consensus +86K; Sept revised 60K to 3K",
+  "caption": "Right before Christmas, the job market went backwards.\n\nAnd September was quietly revised from 60,000 new jobs down to just 3,000.\n\nThat's the backdrop for every family wondering if their job is safe in January.\n\nIt's why people are skipping vacations, cancelling gifts, and saying yes to extra work they're not paid for.\n\nAnd then people wonder why everyone looks tired.\n\nI don't think workers are being dramatic. They're watching the numbers too.\n\nAn emergency fund isn't pessimism. It's peace of mind when the headlines turn."
+ },
+ {
+  "id": "b06_fed",
+  "photo": "money-256294",
+  "text": "[BREAKING:] The Fed just raised interest rates again, to [4% to 4.25%.] More hikes are expected in 2027.",
+  "source": "Federal Reserve FOMC statement, Dec 9 2026: target range 4 to 4-1/4%, +0.25pt, 12-0 vote; second hike in three months",
+  "caption": "If you carry a credit card balance, this one is about you.\n\nMost card rates move with the Fed. On a $6,000 balance at 24%, you're already paying around $1,400 a year just in interest.\n\nEvery hike pushes that number higher, for the same balance.\n\nThat's before car loans and anything else with a variable rate.\n\nAnd then people wonder why the debt never goes down even when they pay every month.\n\nI don't think people are lazy about debt. Most of their payment just never touches the balance.\n\nIn a rising rate world, the high-interest card gets paid first."
+ },
+ {
+  "id": "b07_health",
+  "photo": "surgery-1822458",
+  "text": "Family health insurance through a job now costs [$28,303] a year. Workers pay $7,471 of it, up 9% in one year.",
+  "source": "KFF Employer Health Benefits Survey 2026 (Oct 22): family premium $28,303; worker share $7,471, +9%",
+  "caption": "That's a new car. Every year. Just to be covered.\n\n$7,471 is about $620 a month coming out of a paycheck before you ever see it.\n\nAnd that's before the deductible, copays, and the bill that shows up three months later.\n\nThe raise you got this year? A lot of it went straight here.\n\nThen people wonder why they got a raise and still feel broke.\n\nI don't think people are bad at budgeting. They're losing money before it even hits their account.\n\nWhen you compare job offers, look at the benefits line, not just the salary."
+ },
+ {
+  "id": "b08_card_debt",
+  "photo": "credit-card-1080074",
+  "text": "Americans now owe [$1.29 trillion] on credit cards. Total household debt just hit $19.1 trillion.",
+  "source": "New York Fed Household Debt and Credit Report, Q3 2026 (Nov 10): cards $1.285T, total $19.105T",
+  "caption": "That's not a spending problem. That's a math problem.\n\nWhen rent, food, gas, and insurance all go up faster than paychecks, the gap has to go somewhere. For millions of families, it goes on a card.\n\nAnd at 20%+ interest, $5,000 can take years to pay off with minimum payments.\n\nThat's before the holidays even hit.\n\nThen people wonder why they feel behind no matter how hard they work.\n\nI don't think most people with card debt were reckless. They were just covering the gap.\n\nThe first step out isn't guilt. It's knowing your exact number."
+ },
+ {
+  "id": "b09_bnpl",
+  "photo": "shopping-4000414",
+  "text": "Americans spent a record [$1.1 billion] using Buy Now, Pay Later on Cyber Monday alone.",
+  "source": "Adobe Analytics via Fortune (Dec 10 2026): Cyber Monday BNPL $1.1B, +6% y/y; total online $15.6B",
+  "caption": "Four easy payments. Times five stores. Times one month.\n\nThat's how a $200 gift becomes a $50 payment that lands in January, right next to rent and the electric bill.\n\nOne plan is easy to track. Five plans across different apps is how people get surprised.\n\nThat's before the late fees.\n\nAnd then people wonder why January feels heavier than December.\n\nI don't think people using BNPL are irresponsible. They want to give their family a good Christmas.\n\nJust write every payment down in one place. Your future self will thank you."
+ },
+ {
+  "id": "b10_holiday_debt",
+  "photo": "woman-169286",
+  "text": "58% of borrowers say they're still paying off [last year's] holiday spending.",
+  "source": "Compare.com Holiday Finance Survey 2026 (Nov 16): 1,500 US adults with debt, 58% still owe for last year's holidays",
+  "caption": "New Christmas. Old Christmas still on the card.\n\nThat's the reality for more than half of borrowers in this survey.\n\nWhen last year's gifts are still costing you interest, this year's gifts cost more than the price tag.\n\nThat's before January bills even arrive.\n\nAnd then people wonder why the holidays feel more stressful than joyful.\n\nI don't think parents overspend because they're careless. They just don't want their family to feel the squeeze.\n\nThe best gift this year might be not carrying it into next year."
+ },
+ {
+  "id": "b11_car_price",
+  "photo": "contract-945619",
+  "text": "[BREAKING:] The average new car in America now costs [$51,091.]",
+  "source": "Kelley Blue Book / Cox Automotive ATP report, Nov 2026 (released Dec 9): $51,091; compact cars $28,066",
+  "caption": "That's not a luxury car. That's the average.\n\nWith a typical loan, that's a payment many families pay for 6 or 7 years. For a car that loses value the moment it leaves the lot.\n\nThat's before insurance, gas, and repairs.\n\nThe average compact car is still around $28,066. Nearly half the price.\n\nAnd then people wonder why a car payment feels like a second rent.\n\nI don't think people buy too much car on purpose. The 'normal' price just keeps moving.\n\nReliable beats impressive every single time."
+ }
+]
